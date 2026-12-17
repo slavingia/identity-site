@@ -19,6 +19,10 @@ contact_form_agency: '00N3d0000013vIB'
 contact_form_integration: '00N3d0000013vIC'
 contact_form_topic_id: '00NU0000004z903'
 
+# Official government banner ("An official website of the United States government"). Set to
+# false to leave it off every page until a replacement is ready.
+official_banner_enabled: true
+
 # Contact page phone number enabled (overridden in Cloud.gov Pages)
 contact_phone_number_enabled: false
 contact_phone_number: ''
